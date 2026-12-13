@@ -85,7 +85,13 @@ I used ChatGPT (OpenAI) to help translate the assessment into an implementation 
 
 ## Screenshots
 
-Place screenshots of the running app in `screenshots/` before submission. Recommended captures: event discovery, booking dialog, My Bookings, and the administrator create event form. Do not include real credentials or personal data.
+### Event discovery
+
+![Event discovery screen](event-discovery.jpg)
+
+This is the live discovery screen. The local database currently has no upcoming events, so the app displays its empty state.
+
+More screenshots can be added after populating the app with test events and opening the booking, My Bookings, and administrator screens. Do not include real credentials or personal data.
 
 ## Before submitting
 
