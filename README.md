@@ -89,7 +89,7 @@ I used ChatGPT (OpenAI) to help translate the assessment into an implementation 
 
 ![Event discovery screen](event-discovery.jpg)
 
-This is the live discovery screen. The local database currently has no upcoming events, so the app displays its empty state.
+This screenshot shows three clearly labeled sample events stored in the local demo database. They are sample listings for demonstrating event discovery, not real event announcements.
 
 More screenshots can be added after populating the app with test events and opening the booking, My Bookings, and administrator screens. Do not include real credentials or personal data.
 
